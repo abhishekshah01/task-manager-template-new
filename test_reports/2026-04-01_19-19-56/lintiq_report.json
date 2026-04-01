@@ -1,0 +1,41 @@
+{
+  "overall_score": 80.0,
+  "normalized_score": 0.8,
+  "summary": {
+    "total_errors": 8,
+    "total_warnings": 0,
+    "total_issues": 8
+  },
+  "recommendations": [
+    "Fix 8 ruff error(s) \u2014 these indicate real bugs or broken code.",
+    "Most frequent ruff issue: F401 (7 occurrences)."
+  ],
+  "analyzers_run": [
+    "oxlint",
+    "ruff"
+  ],
+  "analyzer_results": {
+    "oxlint": {
+      "analyzer": "oxlint",
+      "target": "/app/frontend",
+      "errors": 0,
+      "warnings": 0,
+      "total_issues": 0,
+      "score": 100,
+      "diagnostics_count": 0
+    },
+    "ruff": {
+      "analyzer": "ruff",
+      "target": "/app/backend",
+      "errors": 8,
+      "warnings": 0,
+      "total_issues": 8,
+      "score": 60,
+      "diagnostics_count": 8,
+      "rule_counts": {
+        "F401": 7,
+        "F541": 1
+      }
+    }
+  }
+}

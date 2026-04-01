@@ -1,0 +1,116 @@
+{
+  "theme": "Light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "typography": {
+    "fonts": {
+      "headings": "Chivo, sans-serif",
+      "body": "IBM Plex Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl font-black tracking-tighter",
+      "h2": "text-2xl sm:text-3xl font-bold tracking-tight",
+      "h3": "text-xl font-bold tracking-tight",
+      "h4": "text-sm font-bold tracking-wider uppercase",
+      "body": "text-sm sm:text-base leading-relaxed text-[#0A0A0A]",
+      "small": "text-xs font-medium text-[#4B5563]",
+      "issueKey": "text-xs font-mono font-bold tracking-wide text-[#4B5563]"
+    }
+  },
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F9FAFB",
+    "surfaceHover": "#F3F4F6",
+    "border": "rgba(0,0,0,0.12)",
+    "text": {
+      "primary": "#0A0A0A",
+      "secondary": "#4B5563",
+      "muted": "#9CA3AF"
+    },
+    "primary": "#0A0A0A",
+    "primaryHover": "#333333",
+    "issueTypes": {
+      "INITIATIVE": {"bg": "#E0E7FF", "text": "#3730A3", "border": "#C7D2FE"},
+      "DESIGN": {"bg": "#FFEDD5", "text": "#9A3412", "border": "#FED7AA"},
+      "FRONTEND": {"bg": "#E0F2FE", "text": "#0369A1", "border": "#BAE6FD"},
+      "BACKEND": {"bg": "#F1F5F9", "text": "#334155", "border": "#CBD5E1"},
+      "QA": {"bg": "#FEF9C3", "text": "#854D0E", "border": "#FEF08A"},
+      "BUG": {"bg": "#FEE2E2", "text": "#991B1B", "border": "#FECACA"}
+    },
+    "forbidden": ["#1B93A4", "#9D4CDD", "#7351B7"]
+  },
+  "layout_and_spacing": {
+    "strategy": "The 'Control Room' Grid",
+    "borderRadius": "rounded-sm",
+    "spacingScale": "Generous spacing within structured grids. p-4 to p-6 for cards.",
+    "kanbanBoard": {
+      "container": "grid grid-cols-4 gap-0 h-full overflow-hidden border-t border-black/10",
+      "column": "border-r border-black/10 bg-[#FAFAFA] flex flex-col h-full",
+      "columnHeader": "p-4 border-b border-black/10 font-bold uppercase text-xs tracking-widest flex justify-between items-center bg-white sticky top-0 z-10",
+      "cardList": "p-4 flex flex-col gap-3 overflow-y-auto flex-1"
+    },
+    "cards": {
+      "base": "bg-white border border-black/15 p-4 flex flex-col gap-3 cursor-grab transition-all duration-200",
+      "hover": "hover:-translate-y-[2px] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,0.15)] hover:border-black/30",
+      "active": "shadow-[4px_4px_0px_0px_rgba(0,0,0,0.2)] border-black/50 scale-105 z-10 cursor-grabbing"
+    },
+    "navigation": {
+      "sidebar": "w-64 border-r border-black/10 bg-white h-screen flex flex-col sticky top-0",
+      "topbar": "h-14 border-b border-black/10 bg-white flex items-center justify-between px-6"
+    },
+    "sidePanel": "bg-white border-l border-black/10 w-full sm:w-[500px] shadow-2xl p-0 overflow-y-auto"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-black text-white hover:bg-black/90 font-medium tracking-wide h-10 px-4 rounded-sm transition-colors",
+      "secondary": "bg-white text-black border border-black/20 hover:bg-black/5 font-medium tracking-wide h-10 px-4 rounded-sm transition-colors",
+      "ghost": "hover:bg-black/5 text-black rounded-sm transition-colors"
+    },
+    "inputs": "rounded-sm border-black/20 focus:border-black focus:ring-1 focus:ring-black bg-white transition-all",
+    "dialog": "rounded-sm border border-black/20 shadow-xl bg-white",
+    "badges": "rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider border"
+  },
+  "interactions": {
+    "hover": "All interactive elements must change background or border explicitly. Do not rely on opacity.",
+    "motion": "Use minimal animations. Transform translateY for cards, quick fade for modals.",
+    "dragDrop": "Cards must elevate (z-index and shadow) when dragged. Drop zones should highlight subtly (bg-black/5)."
+  },
+  "media": {
+    "image_urls": {
+      "user_avatars": [
+        {
+          "url": "https://images.pexels.com/photos/36535613/pexels-photo-36535613.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "description": "Male avatar 1"
+        },
+        {
+          "url": "https://images.pexels.com/photos/262391/pexels-photo-262391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "description": "Male avatar 2"
+        }
+      ],
+      "company_logo": [
+        {
+          "url": "https://images.pexels.com/photos/5477692/pexels-photo-5477692.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "description": "Minimalist logo for sidebar"
+        }
+      ]
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "stroke-width: 2px for clear, crisp lines. Do not use filled icons unless representing an active state."
+  },
+  "accessibility": {
+    "testing_attributes": "All buttons, inputs, tabs, cards, and modal triggers MUST have data-testid attributes (e.g., data-testid='create-issue-button')",
+    "contrast": "Text contrast must meet WCAG AA standards. Use black/60 for secondary text, never lighter. Focus rings must be black.",
+    "keyboard": "All kanban columns and cards must be keyboard navigable. Provide visual focus rings."
+  },
+  "instructions_to_main_agent": [
+    "Use Shadcn UI extensively, but override the default radii from rounded-md to rounded-sm to fit the brutalist/technical theme. Use .js extensions for React components.",
+    "Do NOT use soft gray background for the main dashboard area; keep the background white, and use border-collapse style grids for kanban boards. The columns shouldn't have rounded corners.",
+    "Implement drag-and-drop. Ensure visual feedback during drag.",
+    "The Create Initiative Modal MUST include a section to auto-create child tasks (Design, Frontend, Backend, QA) via checkboxes.",
+    "Use JetBrains Mono or similar mono font for issue keys (e.g., AP-1, AP-2) to emphasize the technical nature of the app.",
+    "For the right-side issue panel, use the Shadcn Sheet component. It must slide in over the board content, acting as a deep dive with no rounded corners on the sheet.",
+    "Strictly follow the color mappings for issue types provided in this guideline. Do not use generic tailwind colors without mapping them to the functional intent."
+  ]
+}

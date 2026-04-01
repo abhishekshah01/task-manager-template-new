@@ -1,0 +1,41 @@
+{
+  "overall_score": 92.5,
+  "normalized_score": 0.925,
+  "summary": {
+    "total_errors": 3,
+    "total_warnings": 0,
+    "total_issues": 3
+  },
+  "recommendations": [
+    "Fix 3 ruff error(s) \u2014 these indicate real bugs or broken code."
+  ],
+  "analyzers_run": [
+    "oxlint",
+    "ruff"
+  ],
+  "analyzer_results": {
+    "oxlint": {
+      "analyzer": "oxlint",
+      "target": "/app/frontend",
+      "errors": 0,
+      "warnings": 0,
+      "total_issues": 0,
+      "score": 100,
+      "diagnostics_count": 0
+    },
+    "ruff": {
+      "analyzer": "ruff",
+      "target": "/app/backend",
+      "errors": 3,
+      "warnings": 0,
+      "total_issues": 3,
+      "score": 85,
+      "diagnostics_count": 3,
+      "rule_counts": {
+        "F541": 1,
+        "F401": 1,
+        "E741": 1
+      }
+    }
+  }
+}

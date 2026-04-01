@@ -1,0 +1,15 @@
+Quality Report — 2026-04-01_19-19-56
+══════════════════════════════════════════════════
+
+Lintiq
+  Score:  80.0/100
+  Exit:   0
+  Report: /app/test_reports/2026-04-01_19-19-56/lintiq_report.json
+
+E2E Tests (Playwright)
+  Passed: skipped
+  Failed: skipped
+  Exit:   0
+  Report: /app/test_reports/2026-04-01_19-19-56/e2e_results.json
+
+══════════════════════════════════════════════════
