@@ -61,5 +61,5 @@
   "seed_data_creation": "None - used existing seed data",
   "retest_needed": false,
   "should_main_agent_self_test": false,
-  "context_for_next_testing_agent": "Full test suite verified after backend refactoring. Backend DAL modules now use 'import backend.database as db' pattern. DB uses 'taskmanager' name. All tests pass. Tests use localhost:3000 for frontend and localhost:8001 for backend API. External preview URL (https://deadline-dash-103.preview.emergentagent.com) was showing 'Preview Unavailable' during this run but local services work fine."
+  "context_for_next_testing_agent": "Full test suite verified after backend refactoring. Backend DAL modules now use 'import backend.database as db' pattern. DB uses 'taskmanager' name. All tests pass. Tests use localhost:3000 for frontend and localhost:8001 for backend API. External preview URL (https://run-app-demo.preview.emergentagent.com) was showing 'Preview Unavailable' during this run but local services work fine."
 }

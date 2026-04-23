@@ -1,5 +1,13 @@
 """FastAPI application factory for do.it."""
 import logging
+import sys
+from pathlib import Path
+
+# Ensure /app is on sys.path so `backend.*` imports work when uvicorn is launched
+# from /app/backend (as configured by supervisor).
+_APP_ROOT = Path(__file__).resolve().parent.parent
+if str(_APP_ROOT) not in sys.path:
+    sys.path.insert(0, str(_APP_ROOT))
 
 from contextlib import asynccontextmanager
 
