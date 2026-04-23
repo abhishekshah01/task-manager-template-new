@@ -261,7 +261,7 @@ export default function SettingsPage() {
                 onChange={(e) =>
                   setSettings({ ...settings, app_url: e.target.value })
                 }
-                placeholder="https://deadline-master-14.preview.emergentagent.com"
+                placeholder="https://deadline-dash-103.preview.emergentagent.com"
                 className="text-sm rounded-sm border-black/15 font-mono"
                 data-testid="app-url-input"
               />
